@@ -1,0 +1,382 @@
+# Tourez Travel App - Tech Stack MDC
+
+## Core Philosophy
+- **Microservices First**: Every component should be independently deployable
+- **UI-Focused**: Clean, maintainable frontend architecture
+- **Blockchain Ready**: Architecture prepared for future blockchain integration
+- **Simple & Feasible**: Avoid over-engineering, focus on working solutions
+
+## USE - Frontend Stack
+
+### Core Framework
+```
+React Native + Expo
+├── TypeScript (mandatory)
+├── Expo SDK 54+
+└── Metro bundler
+```
+
+### Navigation
+```
+React Navigation v7
+├── Bottom Tabs (primary)
+├── Stack Navigator (secondary)
+└── Deep linking support
+```
+
+### State Management
+```
+Zustand (lightweight)
+├── Store per feature
+├── No boilerplate
+└── TypeScript native
+```
+
+### UI Components
+```
+Native Components Only
+├── View, Text, ScrollView
+├── TouchableOpacity
+├── TextInput
+└── Image
+```
+
+### Styling
+```
+StyleSheet (React Native)
+├── No external UI libraries
+├── Design tokens approach
+└── Responsive design
+```
+
+### Icons & Assets
+```
+Expo Vector Icons
+├── Ionicons (primary)
+├── MaterialIcons (secondary)
+└── Custom SVG support
+```
+
+### HTTP Client
+```
+Fetch API (native)
+├── No Axios dependency
+├── Custom wrapper
+└── Error handling
+```
+
+## DON'T USE - Frontend
+
+### UI Libraries
+```
+ NativeBase
+ React Native Elements
+ UI Kitten
+ Shoutem UI
+ React Native Paper
+```
+
+### State Management
+```
+ Redux (too complex)
+ MobX (overkill)
+ Context API (performance issues)
+```
+
+### Styling Libraries
+```
+ Styled Components
+ Emotion
+ Glamorous
+ NativeWind
+```
+
+### Heavy Dependencies
+```
+ React Native Reanimated (unless needed)
+ React Native Gesture Handler (unless needed)
+ Heavy animation libraries
+```
+
+## Microservices Architecture
+
+### Service Structure
+```
+Frontend (React Native)
+├── UI Service (current)
+├── Auth Service (future)
+├── Booking Service (future)
+├── Payment Service (future)
+├── Blockchain Service (future)
+└── Notification Service (future)
+```
+
+### Service Communication
+```
+HTTP REST APIs
+├── JSON payloads
+├── JWT authentication
+├── Rate limiting
+└── Error handling
+```
+
+### Data Flow
+```
+UI Component → Zustand Store → API Service → Backend
+```
+
+## Blockchain Readiness
+
+### Future Integration Points
+```
+Blockchain Service (Future)
+├── Wallet integration
+├── Smart contracts
+├── Token transactions
+├── NFT support
+└── DeFi features
+```
+
+### Architecture Preparation
+```
+Modular Design
+├── Service isolation
+├── API abstraction
+├── State separation
+└── Event-driven communication
+```
+
+## Mobile-Specific
+
+### Platform Support
+```
+Primary: Android (APK)
+Secondary: iOS (future)
+Web: Not priority
+```
+
+### Performance
+```
+Native performance
+├── No heavy libraries
+├── Optimized images
+├── Lazy loading
+└── Memory management
+```
+
+### Offline Support
+```
+AsyncStorage
+├── User preferences
+├── Cache data
+├── Offline mode
+└── Sync when online
+```
+
+## Development Tools
+
+### Required
+```
+✓ TypeScript
+✓ ESLint
+✓ Prettier
+✓ Expo CLI
+✓ EAS CLI
+```
+
+### Optional
+```
+• Flipper (debugging)
+• React Native Debugger
+• Metro bundler
+```
+
+## Package Management
+
+### Core Dependencies
+```json
+{
+  "expo": "~54.0.9",
+  "react": "19.1.0",
+  "react-native": "0.81.4",
+  "@react-navigation/native": "^7.1.17",
+  "@react-navigation/bottom-tabs": "^7.4.7",
+  "zustand": "^4.4.0",
+  "@expo/vector-icons": "^15.0.2",
+  "expo-linear-gradient": "~15.0.7"
+}
+```
+
+### Development Dependencies
+```json
+{
+  "@types/react": "~19.1.0",
+  "typescript": "~5.9.2",
+  "eslint": "^8.0.0",
+  "prettier": "^3.0.0"
+}
+```
+
+## Build & Deployment
+
+### Build System
+```
+EAS Build
+├── Android APK
+├── Development builds
+├── Preview builds
+└── Production builds
+```
+
+### Environment Management
+```
+Environment Variables
+├── Development
+├── Staging
+├── Production
+└── Blockchain (future)
+```
+
+## Security
+
+### Current
+```
+✓ HTTPS only
+✓ JWT tokens
+✓ Input validation
+✓ Secure storage
+```
+
+### Future (Blockchain)
+```
+• Wallet security
+• Smart contract audits
+• Private key management
+• Transaction signing
+```
+
+## Monitoring
+
+### Basic
+```
+✓ Console logging
+✓ Error boundaries
+✓ Performance metrics
+```
+
+### Future
+```
+• Analytics service
+• Crash reporting
+• Blockchain monitoring
+```
+
+## Design System
+
+### Approach
+```
+Design Tokens
+├── Colors
+├── Typography
+├── Spacing
+├── Border radius
+└── Shadows
+```
+
+### Implementation
+```
+StyleSheet.create()
+├── Consistent naming
+├── Reusable styles
+├── Responsive design
+└── Theme support
+```
+
+## Development Guidelines
+
+### Code Structure
+```
+src/
+├── components/     # Reusable UI components
+├── screens/        # Screen components
+├── services/       # API services
+├── stores/         # Zustand stores
+├── types/          # TypeScript types
+├── utils/          # Utility functions
+└── constants/      # App constants
+```
+
+### Naming Conventions
+```
+✓ PascalCase: Components, Types
+✓ camelCase: Functions, Variables
+✓ UPPER_CASE: Constants
+✓ kebab-case: File names
+```
+
+### File Organization
+```
+✓ One component per file
+✓ Co-located styles
+✓ TypeScript interfaces
+✓ Export/import clarity
+```
+
+## Success Metrics
+
+### Performance
+```
+✓ App startup < 3s
+✓ Screen transitions < 300ms
+✓ Memory usage < 100MB
+✓ Bundle size < 50MB
+```
+
+### Maintainability
+```
+✓ TypeScript coverage 100%
+✓ Component reusability
+✓ Service isolation
+✓ Clear documentation
+```
+
+## Migration Path
+
+### Phase 1: UI Foundation (Current)
+```
+✓ React Native + Expo
+✓ Basic navigation
+✓ Core screens
+✓ Styling system
+```
+
+### Phase 2: State & Services
+```
+• Zustand integration
+• API services
+• Error handling
+• Offline support
+```
+
+### Phase 3: Blockchain Integration
+```
+• Wallet service
+• Smart contracts
+• Token integration
+• DeFi features
+```
+
+---
+
+## Critical Rules
+
+1. **No Heavy Dependencies**: Keep bundle size minimal
+2. **TypeScript Everywhere**: No `any` types allowed
+3. **Microservices Ready**: Every feature should be a service
+4. **Blockchain Compatible**: Architecture must support future blockchain features
+5. **Simple & Working**: Prefer simple solutions over complex ones
+6. **Performance First**: Every decision should consider performance impact
+
+---
+
+*This tech stack is designed for rapid development, easy maintenance, and future blockchain integration.*

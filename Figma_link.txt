@@ -1,0 +1,9 @@
+home_page - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=8-85&t=HkHs6fvOaNK2QkHC-4
+map_page - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=33-392&t=HkHs6fvOaNK2QkHC-4
+highlights_page - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=7-6&t=HkHs6fvOaNK2QkHC-4
+about_the_place - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=104-413&t=HkHs6fvOaNK2QkHC-4
+chatbot_home - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=58-822&t=HkHs6fvOaNK2QkHC-4
+chatbot_replay_template_with_img -https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=58-860&t=HkHs6fvOaNK2QkHC-4
+cahtbot_voiceassistance - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=58-803&t=HkHs6fvOaNK2QkHC-4
+chatbot_replay_template_without_img - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=58-1315&t=HkHs6fvOaNK2QkHC-4
+my_trip - https://www.figma.com/design/fLSpY94fwwdH1AV7mdmN42/Tourez?node-id=104-102&t=HkHs6fvOaNK2QkHC-4
