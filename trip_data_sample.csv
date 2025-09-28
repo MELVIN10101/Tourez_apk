@@ -1,0 +1,7 @@
+title,description,start_date,end_date,budget,currency,travelers_count,is_public,created_at,updated_at,photos_link
+Delhi Heritage Tour,"Exploring iconic historical sites like India Gate, Red Fort, and Humayun's Tomb.",2024-11-10,2024-11-14,15000,INR,2,TRUE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/delhi_trip_photos
+Mumbai City Escape,"Visit Gateway of India, Marine Drive, and Elephanta Caves in Mumbai.",2024-12-05,2024-12-09,20000,INR,3,TRUE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/mumbai_trip_photos
+Bangalore Nature & Palaces,"Touring Lalbagh Botanical Garden, Bangalore Palace, and Cubbon Park.",2025-01-15,2025-01-18,12000,INR,1,FALSE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/bangalore_trip_photos
+Hyderabad Historical Walk,"Exploring Charminar, Golconda Fort, and Hussain Sagar Lake.",2025-02-01,2025-02-04,10000,INR,2,TRUE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/hyderabad_trip_photos
+Goa Beach Holiday,"Relax at Baga Beach, Calangute, and enjoy Goa's nightlife.",2025-03-10,2025-03-15,25000,INR,4,TRUE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/goa_trip_photos
+Jaipur Royal Retreat,"Discover Amber Fort, Hawa Mahal, and City Palace in Jaipur.",2025-04-05,2025-04-09,18000,INR,2,FALSE,2025-09-23 7:41:40,2025-09-23 7:41:40,https://example.com/jaipur_trip_photos
